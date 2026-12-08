@@ -7,7 +7,6 @@
 
 ## Intervenants
 
-- [Jean-Luc Bouchot](https://jlbouchot.github.io)
 - [Mahmoud Elsawy](https://www-sop.inria.fr/atlantis/perso/Mahmoud.Elsawy/elsawy.html)
 
 ## Objectifs
