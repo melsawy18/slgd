@@ -7,7 +7,7 @@
 
 ## Intervenants
 
-- [Jean-Luc Bouchot](https://jlbouchot.github.io)
+- [Ksenia KOZHANOVA] (https://math.univ-cotedazur.fr/bdd_ljad/listings/annuaires/signaletique/5900/)
 - [Mahmoud Elsawy](https://www-sop.inria.fr/atlantis/perso/Mahmoud.Elsawy/elsawy.html)
 
 ## Objectifs
